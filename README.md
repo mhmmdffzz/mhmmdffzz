@@ -1,17 +1,7 @@
 <div align="center">
-  <img src="assets/header.svg" alt="mhmmdffzz" width="100%" />
-
-  <br/><br/>
-
-  <a href="https://discord.com/users/zanhaelle" target="_blank">
-    <img src="https://img.shields.io/badge/discord-0e1118?style=flat-square&logo=discord&logoColor=94a3b8" alt="Discord" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/mhmmdffzz/" target="_blank">
-    <img src="https://img.shields.io/badge/instagram-0e1118?style=flat-square&logo=instagram&logoColor=94a3b8" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="https://www.youtube.com/@mhmmdffzz" target="_blank">
-    <img src="https://img.shields.io/badge/youtube-0e1118?style=flat-square&logo=youtube&logoColor=94a3b8" alt="YouTube" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhmmdffzz/mhmmdffzz/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mhmmdffzz/mhmmdffzz/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mhmmdffzz/mhmmdffzz/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
