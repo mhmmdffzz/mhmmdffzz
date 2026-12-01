@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="presentation">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7aa2f7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#7dcfff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="11" width="820" height="1.5" rx="1" fill="url(#lineGrad)"/>
+  <circle cx="450" cy="11.75" r="3.5" fill="#bb9af7"/>
+</svg>

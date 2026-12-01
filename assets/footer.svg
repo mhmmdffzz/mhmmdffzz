@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" role="presentation">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="900" height="72" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <path d="M0,36 C180,68 340,6 520,34 C680,58 790,14 900,32 L900,72 L0,72 Z" fill="url(#waveGrad2)"/>
+    <path d="M0,44 C200,14 380,66 580,38 C720,18 820,48 900,40 L900,72 L0,72 Z" fill="url(#waveGrad1)"/>
+    <text x="450" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" fill="#a9b1d6" letter-spacing="1.2">
+      CRAFTED WITH CURIOSITY · @mhmmdffzz
+    </text>
+  </g>
+</svg>
